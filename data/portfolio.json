@@ -1,0 +1,461 @@
+[
+  {
+    "id": "house",
+    "title": "ДОМ",
+    "summary": "Каталог загородных домов. Посетитель выбирает проект дома, рассчитывает смету и скачивает её.",
+    "tags": [
+      "коттедж*",
+      "загородн*",
+      "строитель*",
+      "застройщи*",
+      "постройк*",
+      "смет*",
+      "домокомплект*",
+      "стройк*",
+      "строим",
+      "строить",
+      "строят",
+      "построить",
+      "домостроен*"
+    ],
+    "demo": "https://kenaiservice.ru/site-home/",
+    "repo": "https://github.com/pasha-tsaran/Site",
+    "private_repo": "home",
+    "technologies": [
+      "JavaScript",
+      "PDF-LIB"
+    ],
+    "category": "web",
+    "broad_tags": [
+      "дом",
+      "дома",
+      "домов",
+      "недвижимост*",
+      "каркасн*"
+    ],
+    "qualifiers": [
+      "загородн*",
+      "одноэтажн*",
+      "двухэтажн*",
+      "деревянн*",
+      "кирпичн*",
+      "постро*",
+      "смет*",
+      "планировк*"
+    ]
+  },
+  {
+    "id": "auto",
+    "title": "Точка ремонта",
+    "summary": "Лендинг автосервиса с услугами, ценами и записью на ремонт.",
+    "tags": [
+      "автосервис*",
+      "автослесар*",
+      "автомастерск*",
+      "шиномонтаж*",
+      "сто",
+      "техобслуживан*",
+      "ремонт* машин*",
+      "ремонт* авто*",
+      "ремонт* транспорт*",
+      "сервис автомобил*",
+      "аутесрвис*",
+      "автослесар* мастерск*",
+      "авторемонт*",
+      "техцентр*"
+    ],
+    "demo": "https://kenaiservice.ru/landing-autoservice/",
+    "repo": "https://github.com/pasha-tsaran/Landing",
+    "private_repo": "autoservice",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "category": "landing"
+  },
+  {
+    "id": "dogs",
+    "title": "По пути домой",
+    "summary": "Лендинг выставки собак из приютов с анкетами 23 собак, программой и планом визита.",
+    "tags": [
+      "приют*",
+      "выставка животн*"
+    ],
+    "demo": "https://kenaiservice.ru/landing_dogs/",
+    "category": "landing",
+    "broad_tags": [
+      "собак*"
+    ],
+    "qualifiers": [
+      "выставк*",
+      "животн*",
+      "питомц*",
+      "анкет*",
+      "приют*",
+      "бездомн*",
+      "пристро*"
+    ]
+  },
+  {
+    "id": "arena",
+    "title": "Хоккейная арена Polaris",
+    "summary": "Интерактивная 3D-арена с обзором с выбранного кресла и бронированием билетов.",
+    "tags": [
+      "хокке*",
+      "стадион*",
+      "трибун*",
+      "арену",
+      "арена",
+      "арены",
+      "мест* на матч*",
+      "спортивн* арен*",
+      "продаж* абонемент* на матч*",
+      "сектор* стадион*"
+    ],
+    "demo": "https://kenaiservice.ru/reservation/",
+    "repo": "https://github.com/pasha-tsaran/Reservation",
+    "technologies": [
+      "JavaScript"
+    ],
+    "category": "web",
+    "broad_tags": [
+      "билет*",
+      "выбор мест*",
+      "схема зала",
+      "бронь мест*",
+      "бронирован* мест*",
+      "заброниров* мест*",
+      "выбрать кресл*",
+      "заброниров* кресл*",
+      "схем* зал*"
+    ],
+    "qualifiers": [
+      "брон*",
+      "бронирован*",
+      "ьбронированме",
+      "заброниров*",
+      "покуп*",
+      "купить",
+      "мест*",
+      "матч*",
+      "зал*",
+      "кресл*",
+      "выбор*",
+      "выбира*",
+      "выбрать",
+      "сектор*",
+      "событи*",
+      "мероприяти*",
+      "концерт*",
+      "трибун*",
+      "спортивн*",
+      "систем*",
+      "резерв*",
+      "заказ*",
+      "онлайн"
+    ]
+  },
+  {
+    "id": "crm",
+    "title": "Мини-CRM",
+    "summary": "Менеджер ведёт заявки, меняет их статусы и видит историю клиента.",
+    "tags": [
+      "crm",
+      "срм",
+      "воронк*",
+      "учет заявок",
+      "учет клиент*",
+      "отдел продаж"
+    ],
+    "demo": "https://kenaiservice.ru/crm/",
+    "repo": "https://github.com/pasha-tsaran/CRM",
+    "technologies": [
+      "Python"
+    ],
+    "category": "business"
+  },
+  {
+    "id": "weather",
+    "title": "Бот с прогнозом погоды",
+    "summary": "В личных сообщениях ВКонтакте показывает погоду по местоположению и сравнивает прогнозы для двух городов.",
+    "tags": [
+      "погод*",
+      "прогноз*",
+      "метео*"
+    ],
+    "demo": "https://kenaiservice.ru/weather-Bot/",
+    "repo": "https://github.com/pasha-tsaran/TG_VK_MAX_bot",
+    "technologies": [
+      "Python"
+    ],
+    "category": "bot"
+  },
+  {
+    "id": "service",
+    "title": "Аренда сервера",
+    "summary": "На странице сервиса можно скачать приложение для компьютера или телефона.",
+    "tags": [
+      "аренд* сервер*"
+    ],
+    "demo": "https://kenaiservice.ru/service-app/",
+    "repo": "https://github.com/pasha-tsaran/Service",
+    "technologies": [
+      "Dart"
+    ],
+    "category": "web"
+  },
+  {
+    "id": "portfolio",
+    "title": "Сайт-портфолио Павла",
+    "summary": "Посетитель смотрит работы Павла, выбирает услугу и может обсудить заказ.",
+    "tags": [
+      "портфолио",
+      "визитк*"
+    ],
+    "demo": "https://kenaiservice.ru/",
+    "private_repo": "site-prof",
+    "technologies": [
+      "WordPress"
+    ],
+    "category": "web"
+  },
+  {
+    "id": "agent",
+    "title": "ИИ-агент с поиском",
+    "summary": "Ищет информацию по запросу и помнит предыдущие сообщения.",
+    "tags": [
+      "поиск информац*",
+      "поиск в интернет*"
+    ],
+    "repo": "https://github.com/pasha-tsaran/Agent",
+    "technologies": [
+      "Python",
+      "ProxyAPI"
+    ],
+    "category": "bot"
+  },
+  {
+    "id": "telegram",
+    "title": "Диалоговый бот в Telegram",
+    "summary": "Отвечает в личном чате, помнит разговор и позволяет начать новый.",
+    "tags": [],
+    "repo": "https://github.com/pasha-tsaran/Ai-API",
+    "technologies": [
+      "Python",
+      "aiogram",
+      "ProxyAPI"
+    ],
+    "category": "bot"
+  },
+  {
+    "id": "reports",
+    "title": "Отчёт по разговору",
+    "summary": "Составляет отчёт и краткую сводку по тексту разговора с клиентом.",
+    "tags": [
+      "отчет по разговор*",
+      "отчет по встреч*",
+      "сводк* по разговор*"
+    ],
+    "repo": "https://github.com/pasha-tsaran/AI-automation",
+    "technologies": [
+      "Python",
+      "Jinja2",
+      "WeasyPrint"
+    ],
+    "category": "business"
+  },
+  {
+    "id": "support",
+    "title": "Помощник службы поддержки",
+    "summary": "Находит инструкции и фотографии по вопросу сотрудника и помнит ход разговора.",
+    "tags": [
+      "поддержк*",
+      "инструкци*",
+      "баз* знаний"
+    ],
+    "repo": "https://github.com/pasha-tsaran/ai-sklad",
+    "technologies": [
+      "Python",
+      "PostgreSQL"
+    ],
+    "category": "bot"
+  },
+  {
+    "id": "time",
+    "title": "Сервис точного времени",
+    "summary": "Возвращает текущее время сервера.",
+    "tags": [
+      "серверн* врем*",
+      "врем* сервер*"
+    ],
+    "repo": "https://github.com/pasha-tsaran/cdci",
+    "technologies": [
+      "Python",
+      "FastAPI",
+      "Docker"
+    ],
+    "category": "tool"
+  },
+  {
+    "id": "chain",
+    "title": "Редакция",
+    "summary": "Готовит план статьи, текст и иллюстрации для публикации в Дзене.",
+    "tags": [
+      "дзен*",
+      "генерац* статей",
+      "подготовк* статей"
+    ],
+    "repo": "https://github.com/pasha-tsaran/Chain",
+    "technologies": [
+      "Python"
+    ],
+    "category": "business"
+  },
+  {
+    "id": "docker",
+    "title": "Арифметический калькулятор",
+    "summary": "Выполняет арифметические расчёты в браузере.",
+    "tags": [
+      "арифметик*",
+      "арифметическ*"
+    ],
+    "repo": "https://github.com/pasha-tsaran/Dockerfile",
+    "technologies": [
+      "Flask",
+      "Nginx",
+      "Docker Compose"
+    ],
+    "category": "tool"
+  },
+  {
+    "id": "logs",
+    "title": "Просмотр журналов",
+    "summary": "Собирает журналы работы сервисов в одном месте, чтобы оператор мог найти нужное событие.",
+    "tags": [
+      "логирован*",
+      "журнал* событий",
+      "журнал* сервис*"
+    ],
+    "repo": "https://github.com/pasha-tsaran/Graphana",
+    "technologies": [
+      "Loki",
+      "Grafana"
+    ],
+    "category": "tool"
+  },
+  {
+    "id": "memory",
+    "title": "Бот для работы с документами",
+    "summary": "Отвечает с учётом переписки и загруженных текстовых документов.",
+    "tags": [
+      "документ*",
+      "файл*",
+      "загруженн* текст*"
+    ],
+    "repo": "https://github.com/pasha-tsaran/LLM",
+    "technologies": [
+      "Python"
+    ],
+    "category": "bot"
+  },
+  {
+    "id": "mcp",
+    "title": "Бот для поиска электроники",
+    "summary": "Находит товары в каталоге электроники по запросу в Telegram.",
+    "tags": [
+      "электроник*",
+      "гаджет*"
+    ],
+    "repo": "https://github.com/pasha-tsaran/MCP",
+    "technologies": [
+      "Python",
+      "Ollama",
+      "MCP",
+      "SQLite"
+    ],
+    "category": "bot"
+  },
+  {
+    "id": "panel",
+    "title": "Панель управления сервисом",
+    "summary": "Позволяет управлять пользователями, подписками, доступом и обращениями.",
+    "tags": [
+      "админк*",
+      "панель управлен*",
+      "управлен* подписк*"
+    ],
+    "repo": "https://github.com/pasha-tsaran/Panel-Service",
+    "technologies": [
+      "Python",
+      "FastAPI"
+    ],
+    "category": "business"
+  },
+  {
+    "id": "contracts",
+    "title": "Помощник по договорам",
+    "summary": "Помогает работать с договорами контрагентов в текстовых документах.",
+    "tags": [
+      "договор*",
+      "контрагент*"
+    ],
+    "repo": "https://github.com/pasha-tsaran/promt-eng",
+    "technologies": [
+      "Python"
+    ],
+    "category": "bot"
+  },
+  {
+    "id": "proxy",
+    "title": "Помощник для диалогов",
+    "summary": "Сохраняет историю беседы и позволяет продолжать разговор.",
+    "tags": [
+      "истори* бесед*"
+    ],
+    "repo": "https://github.com/pasha-tsaran/ProxyAPI",
+    "technologies": [
+      "Python",
+      "ProxyAPI"
+    ],
+    "category": "bot"
+  },
+  {
+    "id": "refactor",
+    "title": "Сервис пользователей",
+    "summary": "Обрабатывает запросы к данным пользователей.",
+    "tags": [
+      "сервис пользовател*"
+    ],
+    "repo": "https://github.com/pasha-tsaran/Refactoring",
+    "technologies": [
+      "Python",
+      "Go"
+    ],
+    "category": "tool"
+  },
+  {
+    "id": "vk",
+    "title": "Помощник сообщества ВКонтакте",
+    "summary": "Отвечает посетителям сообщества в личных сообщениях и ведёт отдельный диалог с каждым.",
+    "tags": [
+      "сообществ*"
+    ],
+    "repo": "https://github.com/pasha-tsaran/VK_bot",
+    "technologies": [
+      "Python",
+      "Gemini",
+      "ProxyAPI"
+    ],
+    "category": "bot"
+  },
+  {
+    "id": "kenaiservice",
+    "title": "KenaiService",
+    "summary": "В чате ВКонтакте можно описать задачу, посмотреть похожие работы и оставить Павлу заявку.",
+    "tags": ["kenaiservice", "помощник для портфолио"],
+    "private_repo": "Bot-site",
+    "demo": "https://vk.me/kenaiservice",
+    "category": "bot"
+  }
+]

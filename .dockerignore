@@ -1,0 +1,14 @@
+**
+!requirements.txt
+!bot/
+!bot/*.py
+!handlers/
+!handlers/*.py
+!database/
+!database/*.py
+!models/
+!models/*.py
+!services/
+!services/*.py
+!data/
+!data/portfolio.json

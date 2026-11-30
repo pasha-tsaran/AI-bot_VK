@@ -1,0 +1,184 @@
+[
+  {
+    "visitor": 1,
+    "event_id": 1,
+    "text": "/start",
+    "sent": [
+      {
+        "peer_id": 1,
+        "message": "Здравствуйте! Я помощник Павла Царана. Могу рассказать, чем Павел занимается, показать его работы или передать ему вашу задачу.\n\nНа сайте\nhttps://kenaiservice.ru/#work\n\nНа GitHub\nhttps://github.com/pasha-tsaran",
+        "random_id": 1663105305,
+        "keyboard": "{\"one_time\":true,\"inline\":false,\"buttons\":[[{\"action\":{\"label\":\"Что умеет Павел?\",\"type\":\"text\"}}],[{\"action\":{\"label\":\"Посмотреть проекты\",\"type\":\"text\"}}],[{\"action\":{\"label\":\"Как связаться\",\"type\":\"text\"}}],[{\"action\":{\"label\":\"Оставить отклик\",\"type\":\"text\"}}]]}"
+      }
+    ]
+  },
+  {
+    "visitor": 1,
+    "event_id": 2,
+    "text": "Что умеет Павел?",
+    "sent": [
+      {
+        "peer_id": 1,
+        "message": "Павел Царан делает сайты и лендинги, разрабатывает CRM и ботов, подключает внешние сервисы. Может собрать каталог товаров с формой заказа, настроить учёт заявок или сделать ИИ-помощника с поиском по вашим документам.\n\nНа сайте\nhttps://kenaiservice.ru/#work\n\nНа GitHub\nhttps://github.com/pasha-tsaran",
+        "random_id": 1606797870,
+        "keyboard": "{\"one_time\":true,\"inline\":false,\"buttons\":[[{\"action\":{\"label\":\"Посмотреть проекты\",\"type\":\"text\"}}],[{\"action\":{\"label\":\"Как связаться\",\"type\":\"text\"}}],[{\"action\":{\"label\":\"Оставить отклик\",\"type\":\"text\"}}]]}"
+      }
+    ]
+  },
+  {
+    "visitor": 1,
+    "event_id": 3,
+    "text": "Дай ссылку на autoservice",
+    "sent": [
+      {
+        "peer_id": 1,
+        "message": "Точка ремонта — Лендинг автосервиса с услугами, ценами и записью на ремонт.\n\nТочка ремонта\nhttps://kenaiservice.ru/landing-autoservice/\n\nКод проекта «Точка ремонта»\nhttps://github.com/pasha-tsaran/Landing",
+        "random_id": 1745476989,
+        "keyboard": "{\"one_time\":true,\"inline\":false,\"buttons\":[[{\"action\":{\"label\":\"Обсудить заказ\",\"type\":\"text\"}}]]}"
+      }
+    ]
+  },
+  {
+    "visitor": 1,
+    "event_id": 4,
+    "text": "Нужен сайт для продажи кроссовок",
+    "sent": [
+      {
+        "peer_id": 1,
+        "message": "Павел может сделать для вас магазин с каталогом кроссовок. Покупатель выберет модель и размер. Заказ нужно оплачивать на сайте или вы хотите принимать его в мессенджере?",
+        "random_id": 1748694309,
+        "keyboard": "{\"one_time\":true,\"inline\":false,\"buttons\":[[{\"action\":{\"label\":\"Обсудить заказ\",\"type\":\"text\"}}]]}"
+      }
+    ]
+  },
+  {
+    "visitor": 1,
+    "event_id": 5,
+    "text": "Заказы только в ВК",
+    "sent": [
+      {
+        "peer_id": 1,
+        "message": "После выбора размера сайт может собрать название модели, размер и количество в текст заказа. Кнопка скопирует текст и откроет сообщения сообщества ВК, где покупатель вставит и отправит заказ.",
+        "random_id": 1962573969,
+        "keyboard": "{\"one_time\":true,\"inline\":false,\"buttons\":[[{\"action\":{\"label\":\"Обсудить заказ\",\"type\":\"text\"}}]]}"
+      }
+    ]
+  },
+  {
+    "visitor": 2,
+    "event_id": 1,
+    "text": "/start",
+    "sent": [
+      {
+        "peer_id": 2,
+        "message": "Здравствуйте! Я помощник Павла Царана. Могу рассказать, чем Павел занимается, показать его работы или передать ему вашу задачу.\n\nНа сайте\nhttps://kenaiservice.ru/#work\n\nНа GitHub\nhttps://github.com/pasha-tsaran",
+        "random_id": 365426804,
+        "keyboard": "{\"one_time\":true,\"inline\":false,\"buttons\":[[{\"action\":{\"label\":\"Что умеет Павел?\",\"type\":\"text\"}}],[{\"action\":{\"label\":\"Посмотреть проекты\",\"type\":\"text\"}}],[{\"action\":{\"label\":\"Как связаться\",\"type\":\"text\"}}],[{\"action\":{\"label\":\"Оставить отклик\",\"type\":\"text\"}}]]}"
+      }
+    ]
+  },
+  {
+    "visitor": 1,
+    "event_id": 6,
+    "text": "Обсудить заказ",
+    "sent": [
+      {
+        "peer_id": 1,
+        "message": "Можно передать Павлу ваше сообщение и контакт, чтобы он с вами связался?",
+        "random_id": 1605365400,
+        "keyboard": "{\"one_time\":true,\"inline\":false,\"buttons\":[[{\"action\":{\"label\":\"Да, согласен\",\"type\":\"text\"}}],[{\"action\":{\"label\":\"Отказаться\",\"type\":\"text\"}}]]}"
+      }
+    ]
+  },
+  {
+    "visitor": 1,
+    "event_id": 7,
+    "text": "Да, согласен",
+    "sent": [
+      {
+        "peer_id": 1,
+        "message": "Такое письмо передать Павлу?\n\nНужен сайт для продажи кроссовок\nЗаказы только в ВК",
+        "random_id": 208022434,
+        "keyboard": "{\"one_time\":true,\"inline\":false,\"buttons\":[[{\"action\":{\"label\":\"Всё верно\",\"type\":\"text\"}}],[{\"action\":{\"label\":\"Изменить текст\",\"type\":\"text\"}}],[{\"action\":{\"label\":\"Отказаться\",\"type\":\"text\"}}]]}"
+      }
+    ]
+  },
+  {
+    "visitor": 1,
+    "event_id": 8,
+    "text": "Всё верно",
+    "sent": [
+      {
+        "peer_id": 1,
+        "message": "Письмо Павлу\n\nНужен сайт для продажи кроссовок\nЗаказы только в ВК\n\nКуда вам ответить? Укажите @username, почту, телефон или ссылку на профиль VK.",
+        "random_id": 609803091,
+        "keyboard": "{\"one_time\":true,\"inline\":false,\"buttons\":[[{\"action\":{\"label\":\"Изменить текст\",\"type\":\"text\"}}],[{\"action\":{\"label\":\"Отказаться\",\"type\":\"text\"}}]]}"
+      }
+    ]
+  },
+  {
+    "visitor": 1,
+    "event_id": 9,
+    "text": "demo@example.invalid",
+    "sent": [
+      {
+        "peer_id": 1,
+        "message": "Заявка сохранена. Направил письмо Павлу.",
+        "random_id": 309093875,
+        "keyboard": null
+      }
+    ]
+  },
+  {
+    "visitor": 1,
+    "event_id": 9,
+    "text": "demo@example.invalid",
+    "sent": [
+      {
+        "peer_id": 1,
+        "message": "Заявка сохранена. Направил письмо Павлу.",
+        "random_id": 309093875,
+        "keyboard": null
+      }
+    ]
+  },
+  {
+    "visitor": 1,
+    "event_id": 10,
+    "text": "/reset",
+    "sent": [
+      {
+        "peer_id": 1,
+        "message": "Здравствуйте! Я помощник Павла Царана. Могу рассказать, чем Павел занимается, показать его работы или передать ему вашу задачу.\n\nНа сайте\nhttps://kenaiservice.ru/#work\n\nНа GitHub\nhttps://github.com/pasha-tsaran",
+        "random_id": 663004714,
+        "keyboard": "{\"one_time\":true,\"inline\":false,\"buttons\":[[{\"action\":{\"label\":\"Что умеет Павел?\",\"type\":\"text\"}}],[{\"action\":{\"label\":\"Посмотреть проекты\",\"type\":\"text\"}}],[{\"action\":{\"label\":\"Как связаться\",\"type\":\"text\"}}],[{\"action\":{\"label\":\"Оставить отклик\",\"type\":\"text\"}}]]}"
+      }
+    ]
+  },
+  {
+    "visitor": 2,
+    "event_id": 2,
+    "text": "   ",
+    "sent": [
+      {
+        "peer_id": 2,
+        "message": "Пришлите задачу текстом.",
+        "random_id": 1816055597,
+        "keyboard": null
+      }
+    ]
+  },
+  {
+    "visitor": 2,
+    "event_id": 3,
+    "text": "Как связаться",
+    "sent": [
+      {
+        "peer_id": 2,
+        "message": "Напишите Павлу в Telegram или на почту tsaran_pahan@mail.ru. Можно также оставить сообщение здесь.\n\nНаписать Павлу в Telegram\nhttps://t.me/PahaKenai\n\nКонтакты на сайте\nhttps://kenaiservice.ru/#contact",
+        "random_id": 714373431,
+        "keyboard": "{\"one_time\":true,\"inline\":false,\"buttons\":[[{\"action\":{\"label\":\"Оставить отклик\",\"type\":\"text\"}}]]}"
+      }
+    ]
+  }
+]
